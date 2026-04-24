@@ -1,0 +1,128 @@
+1. 🏠 Halaman Home
+Tujuan: Entry point, simple & langsung ke inti
+
+Isi:
+Logo + nama web "CVin"
+Tombol utama:
+➕ Buat CV Baru
+Tombol kecil:
+📂 CV Saya
+⚙️ Pengaturan
+
+UI Style:
+Clean (background putih)
+Tombol besar di tengah (biar fokus)
+
+
+2. 🧾 Halaman Form Input (Multi Step)
+Gunakan step-by-step (wizard) supaya tidak overwhelming.
+
+Step 1: Data Diri
+Nama lengkap
+Email
+No HP
+Alamat
+👉 Tombol: Next →
+
+Step 2: Pendidikan
+Sekolah / Universitas
+Jurusan
+Tahun
+👉 ➕ Tambah data
+
+Step 3: Pengalaman
+Nama perusahaan
+Posisi
+Deskripsi kerja
+💡 Tambahkan fitur:
+Tombol ✨ “Perbaiki Deskripsi”
+(AI bantu bikin lebih profesional)
+
+Step 4: Skill
+Input tag (contoh: Java, Excel, Design)
+
+Step 5: Ringkasan Profil
+Text area
+Tombol:
+✨ “Generate otomatis” (AI bantu bikin)
+
+🎯 UI Tips:
+Gunakan progress bar di atas:
+[● ● ○ ○ ○]
+Setiap halaman fokus 1 hal saja
+
+
+3. 🎨 Halaman Pilih Template
+Tampilan:
+Grid 2 kolom
+
+Contoh:
+[Template 1]   [Template 2]
+[Template 3]   [Template 4]
+
+Fitur:
+Preview kecil
+Label:
+Free
+Premium ⭐
+👉 Klik → masuk preview
+
+
+4. 👀 Halaman Preview CV
+Isi:
+Tampilan CV real (seperti PDF)
+Scroll vertical
+
+Tombol bawah:
+✏️ Edit
+🎨 Ganti Template
+⬇️ Download PDF
+
+
+5. 📄 Halaman Export
+Setelah klik download:
+
+Popup:
+Pilih format:
+PDF
+Nama file
+👉 Tombol:
+Download
+
+
+6. 📂 Halaman “CV Saya”
+Menampilkan daftar CV user
+
+Contoh:
+CV 1 - Software Engineer
+CV 2 - Admin
+CV 3 - Fresh Graduate
+
+Fitur:
+Edit
+Download ulang
+Hapus
+
+
+
+🎨 STYLE DESIGN (PENTING BANGET)
+🎯 Warna
+Primary: Biru (#4A90E2) → profesional
+Secondary: Abu-abu muda
+Background: Putih
+
+🔤 Font
+Sans-serif (clean & modern)
+Contoh:
+Poppins
+Inter
+
+🔘 Button Style
+Rounded (border radius besar)
+Shadow ringan
+
+⚡ UX Prinsip Utama
+Maksimal 5 klik → jadi CV
+Tidak bikin user mikir
+Fokus ke kecepatan
+Responsif
